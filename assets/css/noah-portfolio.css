@@ -106,7 +106,8 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
 .portfolio-story { padding-block: 3em; max-width: 680px; }
 .portfolio-story h2 { font-size: 34px; }
 .portfolio-story .story-copy { font-size: 17px; line-height: 1.85; }
-.portfolio-future ul { padding-left: 1.25em; margin-bottom: 32px; }
+.portfolio-future { max-width: 960px; }
+.portfolio-future > .section-top, .portfolio-future > .story-copy { max-width: 650px; margin-inline: auto; }
 .portfolio-future h3 { font: 500 24px/1.5 "Noto Serif KR", Georgia, serif; margin-bottom: 14px; }
 .noah-section { position: relative; padding: 10em 0; }
 .noah-section .intro-heading span { color: #737076; }
@@ -124,6 +125,8 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
   font: 700 clamp(16px, 4.8cqw, 38px)/1.05 "Playfair Display", Georgia, serif;
 }
 .titled-photo .consultation-title { right: 4%; bottom: 14%; text-align: right; }
+.island-photo { margin: 32px 0 0; }
+.titled-photo .island-title { top: 7%; right: 4%; bottom: auto; color: #42342c; }
 .titled-photo:has(.learning-photo-title)::before {
   content: "";
   position: absolute;
@@ -138,7 +141,6 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
   color: #fff8e8;
   white-space: nowrap;
 }
-.experience-photo figcaption { margin-top: 8px; color: #5f5b60; font-size: 14px; }
 .portfolio-services .services h3, .portfolio-feature h3 { font: 500 24px/1.5 "Noto Serif KR", Georgia, serif; margin-bottom: 14px; }
 .portfolio-services .services p, .portfolio-feature p { line-height: 1.85; margin-bottom: 20px; }
 .portfolio-services .text-link { color: #784e94; text-decoration: underline; text-underline-offset: 4px; }
@@ -206,7 +208,7 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
 .reading-note .cover-credit { font-size: 14px; }
 .reading-note .cover-credit a { color: #784e94; }
 
-.connection-links { display: flex; flex-wrap: wrap; gap: 12px 30px; }
+.connection-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4em; }
 .connection-links a, .site-credit a { color: #784e94; }
 .site-credit, .site-credit span { color: #5f5b60; font-size: 14px; }
 

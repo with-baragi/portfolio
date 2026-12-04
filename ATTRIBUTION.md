@@ -18,6 +18,7 @@ The volunteer, hiking, exercise, lecture, and workshop photographs were supplied
 The MoneyFlow cover is an AI-generated editorial illustration of a hand adjusting a paper terrain model to depict how changes in assumptions affect lifetime cash flow. The daylight color version is stored at `assets/images/moneyflow-life-terrain-daylight.png`.
 The client leaving a financial planning consultation and the apple detection experiment are illustrative scenes made with the built-in image generation tool. They are stored at `assets/images/after-the-consultation.webp` and `assets/images/how-machines-see.webp`.
 MoneyFlow service: https://moneyflow.baragi.ai.kr/
+The closing image for the 2027 island travel plan is an AI-generated illustration of a fictional Korean island harbor, stored at `assets/images/island-journeys.webp`.
 The reading note identifies the Korean edition of Yu Hua's To Live (ISBN 9788971847251). Cover by the publisher Green Forest (푸른숲), image source: https://image.aladin.co.kr/product/93/55/cover500/8971847255_2.jpg
 
 Upstream libraries retain their respective copyright and license notices.
