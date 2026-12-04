@@ -15,7 +15,8 @@ navigation, and supplemental styling have been customized for 최원진.
 
 Both portraits were supplied by 최원진 and are stored as provided. The limestone entrance and reading-room backgrounds are generated images applied through CSS.
 The volunteer, hiking, exercise, lecture, and workshop photographs were supplied by 최원진.
-The MoneyFlow cover is an AI-generated editorial illustration blending photographic light with simplified architectural forms, a branching path, and Korean serif typography about alternative futures. It was generated with the built-in image generation tool and is stored at `assets/images/moneyflow-life-choices.png`.
+The MoneyFlow cover is an AI-generated editorial illustration of a hand adjusting a paper terrain model to depict how changes in assumptions affect lifetime cash flow. The daylight color version is stored at `assets/images/moneyflow-life-terrain-daylight.png`.
+The client leaving a financial planning consultation and the apple detection experiment are illustrative scenes made with the built-in image generation tool. They are stored at `assets/images/after-the-consultation.webp` and `assets/images/how-machines-see.webp`.
 MoneyFlow service: https://moneyflow.baragi.ai.kr/
 The reading note identifies the Korean edition of Yu Hua's To Live (ISBN 9788971847251). Cover by the publisher Green Forest (푸른숲), image source: https://image.aladin.co.kr/product/93/55/cover500/8971847255_2.jpg
 
