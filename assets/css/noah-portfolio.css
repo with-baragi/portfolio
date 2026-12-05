@@ -125,7 +125,7 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
   font: 700 clamp(16px, 4.8cqw, 38px)/1.05 "Playfair Display", Georgia, serif;
 }
 .titled-photo .consultation-title { right: 4%; bottom: 14%; text-align: right; }
-.island-photo { margin: 32px 0 0; }
+.island-photo { margin: 32px auto 24px; max-width: 650px; }
 .titled-photo .island-title { top: 7%; right: 4%; bottom: auto; color: #42342c; }
 .titled-photo:has(.learning-photo-title)::before {
   content: "";
@@ -144,18 +144,33 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
 .portfolio-services .services h3, .portfolio-feature h3 { font: 500 24px/1.5 "Noto Serif KR", Georgia, serif; margin-bottom: 14px; }
 .portfolio-services .services p, .portfolio-feature p { line-height: 1.85; margin-bottom: 20px; }
 .portfolio-services .text-link { color: #784e94; text-decoration: underline; text-underline-offset: 4px; }
-.portfolio-feature {
+.portfolio-feature, .service-pair, .journal-grid .journal-entry, .work-entry.moneyflow {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
   gap: 48px;
 }
+.service-pair { align-items: start; }
+.service-pair .experience-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
 .portfolio-feature .experience-photo, .portfolio-feature p:last-child { margin-bottom: 0; }
 .consulting-feature { margin-bottom: 64px; }
 .portfolio-learning .bold { font-size: min(250px, 19vw); }
 
-.work-entry.moneyflow { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 48px; margin-bottom: 0; }
+.work-entry.moneyflow { margin-bottom: 0; }
 .moneyflow-preview { margin: 0; }
+.life-trial-feature { clear: both; padding-top: clamp(44px, 6vw, 80px); }
+.life-trial-feature figure::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(46, 29, 18, .85), transparent 13%);
+  pointer-events: none;
+}
+.titled-photo .life-trial-title {
+  inset: auto 0 1.3%;
+  color: #fff7e5;
+  text-align: center;
+}
 .moneyflow-preview > a { display: block; position: relative; }
 .moneyflow-preview img { display: block; width: 100%; height: auto; }
 .moneyflow-wordmark {
@@ -169,33 +184,28 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
 .moneyflow .desc h3 { font-size: 28px; }
 .moneyflow .desc .read a { font-size: 15px; letter-spacing: .02em; }
 
-.journal-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 64px 32px; }
+.journal-grid { display: grid; gap: 64px; }
 .journal-grid .article { min-width: 0; margin-bottom: 0; }
-.journal-grid .journal-text { grid-column: 1 / -1; max-width: 680px; }
-.journal-grid .article .blog-img { margin-bottom: 24px; }
-.journal-grid .reading-note { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); align-items: start; gap: 48px; }
-.journal-grid .reading-note .blog-img { margin-bottom: 0; }
+.journal-grid .article .blog-img { aspect-ratio: 3 / 2; margin: 0; }
 .article .reading-cover {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 6 / 5;
   background: #eae3dd;
-  padding: clamp(16px, 3vw, 32px);
 }
 .article .reading-cover img {
-  display: block;
+  position: absolute;
+  inset: 7% 0;
+  margin-inline: auto;
   width: auto;
-  height: 100%;
-  min-height: 0;
-  max-height: 360px;
+  height: 86%;
   object-fit: contain;
   box-shadow: 0 10px 26px #32242140;
 }
-.article .activity-cover { aspect-ratio: 4 / 3; background: #eae3dd; }
-.article .volunteer-cover { aspect-ratio: 4 / 3; }
-.article .activity-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.article .activity-cover { background: #eae3dd; }
+.article .activity-cover img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.activity-cover .film-poster { position: absolute; inset: 0; height: 100%; margin: 0; background: white; clip-path: polygon(59% 0, 100% 0, 100% 100%, 39% 100%); }
+.article .activity-cover .film-poster img { inset: 0 0 0 auto; width: auto; max-width: 55%; object-fit: contain; transform: none; }
 .article .volunteer-cover img { object-position: 55% center; }
-.article .hiking-cover img { object-position: 65% center; }
+.article .hiking-cover img { object-position: center 76%; }
+.article .crossfit-cover img { object-position: center top; }
 .journal-entry .blog-img:focus-visible img { transform: scale(1.1); }
 .journal-entry .blog-img:focus-visible .overlay { opacity: 1; }
 .journal-entry .blog-img:focus-visible .link { opacity: 1; bottom: 50px; }
@@ -221,16 +231,14 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
   .portfolio-about .hero-backdrop-row .bold { margin-bottom: 18px; }
   .portfolio-about .hero-profile-row .about-desc { margin: 24px auto 0; max-width: 390px; }
   .portfolio-portraits, .portrait-controls { max-width: 390px; margin-inline: auto; }
-  .work-entry.moneyflow, .portfolio-feature { grid-template-columns: 1fr; gap: 28px; }
+  .work-entry.moneyflow, .portfolio-feature, .service-pair, .journal-grid .journal-entry { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .consulting-feature { margin-bottom: 48px; }
   .portfolio-about .bold, .noah-section .bold { font-size: 60px; }
   .portfolio-about #hero-title { font-size: 40px; }
   .portfolio-about .about-desc .desc { padding-left: 0; }
   .portfolio-about .about-desc .rotate { display: none; }
   .portfolio-services .services { margin-bottom: 32px; }
-  .journal-grid { grid-template-columns: minmax(0, 680px); justify-content: center; gap: 56px; }
-  .journal-grid .reading-note { grid-template-columns: 1fr; gap: 24px; }
-  .journal-grid .article .blog-img { max-width: 520px; }
+  .journal-grid { gap: 56px; }
 }
 
 @media (max-width: 768px) {

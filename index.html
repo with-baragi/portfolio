@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="assets/vendor/noah/owl.carousel.min.css">
     <link rel="stylesheet" href="assets/vendor/noah/owl.theme.default.min.css">
     <link rel="stylesheet" href="assets/vendor/noah/style.css">
-    <link rel="stylesheet" href="assets/css/noah-portfolio.css?v=20261204-island">
+    <link rel="stylesheet" href="assets/css/noah-portfolio.css?v=20261204-photo-layout">
     <script src="assets/vendor/noah/modernizr-2.6.2.min.js"></script>
   </head>
   <body>
@@ -173,8 +173,8 @@
                         <p>또한 재무계획을 세우는 데 그치지 않고, 스스로 금융생활을 관리하고 합리적인 의사결정을 내릴 수 있도록 재무코칭을 진행하고 있습니다.</p>
                       </div>
                     </article>
-                    <div class="row">
-                      <div class="col-md-6">
+                    <div class="service-pair">
+                      <div>
                         <div class="services animate-box">
                           <figure class="experience-photo">
                             <img src="assets/images/financial-lecture.webp" width="1200" height="750" loading="lazy" alt="강의실 앞에서 금융생활을 주제로 발표하는 최원진">
@@ -187,7 +187,7 @@
                           </a>
                         </div>
                       </div>
-                      <div class="col-md-6">
+                      <div>
                         <div class="services animate-box">
                           <figure class="experience-photo">
                             <img src="assets/images/cashflow-workshop.webp" width="1200" height="750" loading="lazy" alt="참가자들과 보드와 카드를 펼쳐 두고 게임을 진행하는 최원진">
@@ -272,6 +272,19 @@
                     </div>
                   </div>
                 </div>
+                <article id="life-trial" class="portfolio-feature life-trial-feature animate-box" aria-labelledby="life-trial-title">
+                  <figure class="experience-photo titled-photo">
+                    <img src="assets/images/life-trial.webp" width="1536" height="1024" loading="lazy" alt="인생 체험판의 여덟 직업 캐릭터가 각자의 소품을 들고 마을 광장에 모인 모습">
+                    <span class="photo-title life-trial-title" lang="en">A Life in Choices</span>
+                  </figure>
+                  <div>
+                    <h3 id="life-trial-title">인생 체험판 — 금융 IQ를 높이는 머니 게임</h3>
+                    <p>다양한 인생의 선택을 통해 돈을 관리하는 방법과 금융 의사결정을 배울 수 있는 시뮬레이션 게임입니다.</p>
+                    <p>여덟 가지 직업 중 하나를 선택해 소득과 지출을 관리하고, 투자와 주택 마련부터 결혼, 출산, 실직 등 다양한 상황을 경험합니다.</p>
+                    <p>캐시플로우 보드게임에서 아이디어를 얻었지만, 단순히 많은 돈을 모으는 것이 목적은 아닙니다. 정답을 알려주기보다는 자신의 선택이 어떤 결과로 이어지는지 경험하며 금융에 대한 이해를 높이도록 구성했습니다.</p>
+                    <p>무엇보다 교육과 재미를 함께 담는 데 중점을 두고 개발하고 있으며, 향후 금융 강의에서도 활용할 계획입니다.</p>
+                  </div>
+                </article>
               </div>
             </div>
           </div>
@@ -350,9 +363,15 @@
                     <p>운동하고 나면 몸은 조금 힘들어도 기분이 상쾌하고, 하루를 잘 보냈다는 만족감도 듭니다. 그래서 건강을 관리하기 위한 목적뿐만 아니라 그 자체를 즐기는 취미로 꾸준히 이어가고 싶습니다.</p>
                   </div>
                 </article>
-                <article class="article journal-entry journal-text" aria-labelledby="interests-note">
+                <article class="article journal-entry" id="baseball-and-film" aria-labelledby="interests-note">
+                  <a class="blog-img activity-cover" href="#interests-note" aria-label="야구와 영화 이야기 읽기">
+                    <img src="assets/images/baseball-and-film.webp" width="1536" height="1024" loading="lazy" alt="롯데 자이언츠 응원 머플러를 든 관중">
+                    <span class="film-poster"><img src="assets/images/forrest-gump-poster.jpg" width="535" height="713" loading="lazy" alt="벤치에 앉은 톰 행크스와 영화 제목이 담긴 포레스트 검프 극장 포스터"></span>
+                    <span class="overlay" aria-hidden="true"></span>
+                    <span class="link" aria-hidden="true"><span class="read">읽기</span></span>
+                  </a>
                   <div class="desc">
-                    <h3 id="interests-note">야구와 영화</h3>
+                    <h3 id="interests-note" tabindex="-1">야구와 영화</h3>
                     <p>야구를 좋아하고 직접 야구장에 가서 경기를 관람하는 것도 즐깁니다. 경기 자체의 재미도 있지만 많은 사람과 함께 응원하는 야구장 특유의 분위기도 좋습니다.</p>
                     <p>그리고 영화는 장르에 크게 구애받지 않고 보는 편이지만, 특히 추리와 미스터리 장르를 좋아합니다. 이야기 속 단서를 찾아가며 결말을 예상하는 재미가 있기 때문입니다.</p>
                   </div>
@@ -368,10 +387,6 @@
           <div class="story-copy">
             <p>재무상담과 금융교육은 앞으로도 계속 이어가고 싶은 일입니다. 여기에 인공지능을 활용한 프로그램 개발과 새로운 교육 콘텐츠 제작을 더해 활동 분야를 넓혀갈 계획입니다.</p>
             <p>일뿐만 아니라 독서와 운동, 여행도 꾸준히 즐기고 싶습니다. 관심 있는 분야를 새롭게 배우고 다양한 경험을 하면서, 그 과정에서 만들어지는 이야기들을 글과 사진, 영상으로 남겨보려고 합니다.</p>
-            <h3>2027년 국내 섬 탐방</h3>
-            <p>2027년부터 우리나라의 여러 섬을 하나씩 여행해 볼 계획입니다.</p>
-            <p>두세 달에 한 번씩 새로운 섬을 찾아가 며칠 동안 머물며 섬 곳곳을 둘러보고, 여행에서 만난 풍경과 이야기를 기록하려고 합니다.</p>
-            <p>사진과 글뿐만 아니라 영상으로도 남기면서 오랫동안 이어갈 개인 여행 프로젝트로 만들어 갈 생각입니다.</p>
           </div>
           <figure class="experience-photo island-photo">
             <div class="titled-photo">
@@ -379,6 +394,12 @@
               <span class="photo-title island-title" lang="en">Island Journeys</span>
             </div>
           </figure>
+          <div class="story-copy">
+            <h3>2027년 국내 섬 탐방</h3>
+            <p>2027년부터 우리나라의 여러 섬을 하나씩 여행해 볼 계획입니다.</p>
+            <p>두세 달에 한 번씩 새로운 섬을 찾아가 며칠 동안 머물며 섬 곳곳을 둘러보고, 여행에서 만난 풍경과 이야기를 기록하려고 합니다.</p>
+            <p>사진과 글뿐만 아니라 영상으로도 남기면서 오랫동안 이어갈 개인 여행 프로젝트로 만들어 갈 생각입니다.</p>
+          </div>
         </section>
       </main>
       <footer id="connect" tabindex="-1" aria-labelledby="connect-title">
