@@ -155,6 +155,15 @@ header .colorlib-navbar-brand .colorlib-logo:focus-visible { outline: 2px solid 
 .portfolio-feature .experience-photo, .portfolio-feature p:last-child { margin-bottom: 0; }
 .consulting-feature { margin-bottom: 64px; }
 .portfolio-learning .bold { font-size: min(250px, 19vw); }
+.portfolio-learning .portfolio-feature + .portfolio-feature { margin-top: clamp(44px, 6vw, 80px); }
+.graduation-caption {
+  position: absolute;
+  inset: 17% 4% auto;
+  text-align: center;
+  color: #21332f;
+  font: 600 clamp(14px, 3.6cqw, 23px)/1.4 "Noto Serif KR", Georgia, serif;
+  word-break: keep-all;
+}
 
 .work-entry.moneyflow { margin-bottom: 0; }
 .moneyflow-preview { margin: 0; }
